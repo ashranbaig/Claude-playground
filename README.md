@@ -8,3 +8,7 @@ Open `index.html` in a browser, or run `python3 -m http.server` and visit http:/
 
 ## Deploy on GitHub Pages
 Settings → Pages → Source: *Deploy from a branch* → pick the branch and `/ (root)`.
+
+## nestedliving.studio
+Website for the custom luxury furniture studio lives in `nestedliving/index.html`
+(plain HTML/CSS/JS, no build step). On GitHub Pages it is served at `/nestedliving/`.
